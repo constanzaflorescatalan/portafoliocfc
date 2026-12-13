@@ -1080,107 +1080,136 @@
           ]
         },
         {
-          "id": "estacionamiento",
-          "title": "Arriendo de Estacionamientos",
+          "id": "agenda-de-vida",
+          "title": "Agenda de Vida",
           "isDemo": false,
-          "type": "Sistema web",
-          "client": "Proyecto académico",
-          "subtitle": "Sistema web para arrendar estacionamientos por día y hora, con cuentas de cliente y de dueño.",
-          "intro": "Quien arrienda busca por comuna, fecha y horario, ve los estacionamientos libres con su precio por hora, reserva, modifica o cancela, y después califica al dueño. Quien es dueño publica sus estacionamientos, los habilita o deshabilita y genera informes en PDF de lo recaudado.",
+          "type": "Aplicación web",
+          "client": "Proyecto personal",
+          "subtitle": "Una agenda con forma de juego: una casa en pixel art que se va llenando de vida a medida que completas tu día.",
+          "intro": "Agenda de Vida organiza el día a día como un juego acogedor. Tu personaje vive en una casa en pixel art, camina a cada habitación (cocina, lavado, pagos, gimnasio, salidas, estudio y tu pieza) y se cambia de look según lo que va a hacer. Cada tarea que completas da puntos; al subir de nivel aparecen objetos nuevos en la casa, y una escalera al cielo muestra cuánto falta para una meta de ahorro. Las capturas usan datos de ejemplo.",
           "role": "Diseño y desarrollo",
-          "context": "Proyecto académico en equipo · Duoc UC",
-          "years": "2023",
-          "scope": "Diseño de interfaz, desarrollo web con Python y Django, base de datos y reportes",
-          "mediaBg": "#ECEAF2",
+          "context": "Proyecto personal",
+          "years": "2026",
+          "scope": "Diseño de interfaz y pixel art, lógica del juego, recordatorios, guardado en la cuenta y versión para celular",
+          "mediaBg": "#14122a",
           "links": [],
           "cover": {
-            "src": "assets/proyectos/estacionamiento/7.0-portada.webp",
-            "fallback": "assets/proyectos/estacionamiento/7.0-portada.jpg",
-            "alt": "Inicio del sistema de arriendo de estacionamientos en computador",
-            "ratio": "8/5"
+            "src": "assets/proyectos/agenda-de-vida/8.0-portada.webp",
+            "fallback": "assets/proyectos/agenda-de-vida/8.0-portada.jpg",
+            "alt": "Agenda de Vida en computador: tablero con nivel y áreas, la casa en pixel art y la lista de recomendaciones",
+            "ratio": "3/2"
           },
           "sections": [
             {
-              "title": "Entrada y tipos de cuenta",
-              "layout": "phone",
-              "text": "Al registrarse se elige si la cuenta es de cliente o de dueño; cada una ve un menú y funciones distintas.",
+              "title": "Las tareas se van completando",
+              "layout": "feature",
+              "text": "Al marcar «Ya lo hice» la tarea se tacha y suma puntos. Al subir de nivel aparecen confeti y un objeto nuevo en la casa, y el personaje camina hasta la habitación siguiente. Todo respeta «reducir movimiento» y tiene un modo calmo.",
               "media": [
                 {
-                  "src": "assets/proyectos/estacionamiento/7.01-inicio.webp",
-                  "fallback": "assets/proyectos/estacionamiento/7.01-inicio.jpg",
-                  "alt": "Inicio del sistema en celular, con la bienvenida y una foto de autos estacionados",
-                  "ratio": "195/332",
-                  "caption": "Inicio"
-                },
-                {
-                  "src": "assets/proyectos/estacionamiento/7.02-registro.webp",
-                  "fallback": "assets/proyectos/estacionamiento/7.02-registro.jpg",
-                  "alt": "Registro con elección entre cuenta de cliente o de dueño",
-                  "ratio": "195/332",
-                  "caption": "Registro"
-                },
-                {
-                  "src": "assets/proyectos/estacionamiento/7.03-login.webp",
-                  "fallback": "assets/proyectos/estacionamiento/7.03-login.jpg",
-                  "alt": "Formulario de inicio de sesión",
-                  "ratio": "195/332",
-                  "caption": "Inicio de sesión"
+                  "src": "assets/proyectos/agenda-de-vida/8.1-animacion.webp",
+                  "fallback": "assets/proyectos/agenda-de-vida/8.1-animacion.jpg",
+                  "alt": "Animación: al marcar una tarea como hecha suma puntos, sube de nivel, aparecen confeti y un aviso con el objeto nuevo, y el personaje camina a otra habitación",
+                  "ratio": "3/2",
+                  "caption": "Datos de ejemplo"
                 }
               ]
             },
             {
-              "title": "Buscar, reservar y calificar",
-              "layout": "phone",
-              "text": "El cliente filtra por comuna y horario, reserva un estacionamiento libre y, al terminar el arriendo, califica al dueño. En su perfil registra sus vehículos.",
+              "title": "Una casa, siete lugares",
+              "layout": "grid",
+              "columns": 2,
+              "text": "Cada habitación es un área de la vida. El personaje llega caminando y cambia de look: gorro de chef en la cocina, moño y canasto en el lavado, ropa deportiva en el gimnasio, antifaz en tu pieza y un look distinto en cada escritorio de trabajo.",
               "media": [
                 {
-                  "src": "assets/proyectos/estacionamiento/7.04-buscar.webp",
-                  "fallback": "assets/proyectos/estacionamiento/7.04-buscar.jpg",
-                  "alt": "Búsqueda por comuna, fecha y hora de inicio y término",
-                  "ratio": "195/332",
-                  "caption": "Buscar"
+                  "src": "assets/proyectos/agenda-de-vida/8.2-lavado.webp",
+                  "fallback": "assets/proyectos/agenda-de-vida/8.2-lavado.jpg",
+                  "alt": "Lavado: el personaje con moño y canasto, entre ropa y plantas",
+                  "ratio": "1400/1053",
+                  "caption": "Lavado"
                 },
                 {
-                  "src": "assets/proyectos/estacionamiento/7.05-resultados.webp",
-                  "fallback": "assets/proyectos/estacionamiento/7.05-resultados.jpg",
-                  "alt": "Resultado de la búsqueda con dirección, precio por hora y botón Reservar",
-                  "ratio": "195/332",
-                  "caption": "Resultados"
+                  "src": "assets/proyectos/agenda-de-vida/8.2-gym.webp",
+                  "fallback": "assets/proyectos/agenda-de-vida/8.2-gym.jpg",
+                  "alt": "Gimnasio: el personaje con ropa deportiva y el avance semanal",
+                  "ratio": "1400/1053",
+                  "caption": "Gimnasio"
                 },
                 {
-                  "src": "assets/proyectos/estacionamiento/7.06-calificar.webp",
-                  "fallback": "assets/proyectos/estacionamiento/7.06-calificar.jpg",
-                  "alt": "Ventana para calificar al dueño con estrellas y un comentario",
-                  "ratio": "195/332",
-                  "caption": "Calificar"
+                  "src": "assets/proyectos/agenda-de-vida/8.2-estudio.webp",
+                  "fallback": "assets/proyectos/agenda-de-vida/8.2-estudio.jpg",
+                  "alt": "Estudio: dos escritorios de trabajo, cada uno con su look",
+                  "ratio": "1400/1053",
+                  "caption": "Estudio"
                 },
                 {
-                  "src": "assets/proyectos/estacionamiento/7.07-perfil.webp",
-                  "fallback": "assets/proyectos/estacionamiento/7.07-perfil.jpg",
-                  "alt": "Perfil del cliente con sus vehículos registrados",
-                  "ratio": "195/332",
-                  "caption": "Perfil"
+                  "src": "assets/proyectos/agenda-de-vida/8.2-pieza.webp",
+                  "fallback": "assets/proyectos/agenda-de-vida/8.2-pieza.jpg",
+                  "alt": "Mi pieza: el personaje con antifaz, el calendario y un gatito desbloqueado",
+                  "ratio": "1400/1053",
+                  "caption": "Mi pieza"
                 }
               ]
             },
             {
-              "title": "Panel del dueño",
-              "layout": "phone",
-              "text": "El dueño administra sus estacionamientos y descarga un informe en PDF con lo recaudado en un rango de fechas.",
+              "title": "Escalera al cielo",
+              "layout": "feature",
+              "text": "Cada meta de ahorro es una escalera hacia las nubes: cada aporte sube un peldaño y el mensaje cambia según el avance.",
               "media": [
                 {
-                  "src": "assets/proyectos/estacionamiento/7.08-dueno.webp",
-                  "fallback": "assets/proyectos/estacionamiento/7.08-dueno.jpg",
-                  "alt": "Panel del dueño con su estacionamiento y el botón para deshabilitarlo",
-                  "ratio": "195/332",
-                  "caption": "Mis estacionamientos"
+                  "src": "assets/proyectos/agenda-de-vida/8.3-escalera.webp",
+                  "fallback": "assets/proyectos/agenda-de-vida/8.3-escalera.jpg",
+                  "alt": "Escalera al cielo con el avance de una meta de ahorro y el panel de aportes",
+                  "ratio": "440/271",
+                  "caption": "Escalera al cielo"
+                }
+              ]
+            },
+            {
+              "title": "El tablero del día",
+              "layout": "feature",
+              "text": "Nivel y experiencia, un jefe semanal que mide cuántas acciones llevas, la misión del día y las cinco áreas (Casa, Hobbies, Trabajo, Día a día y Ahorro) con sus pendientes. Las recomendaciones se ordenan por urgencia y explican por qué aparecen.",
+              "media": [
+                {
+                  "src": "assets/proyectos/agenda-de-vida/8.4-tablero.webp",
+                  "fallback": "assets/proyectos/agenda-de-vida/8.4-tablero.jpg",
+                  "alt": "Tablero con nivel, jefe semanal, misión del día y las cinco áreas de la vida",
+                  "ratio": "1100/213",
+                  "caption": "Tablero del día"
+                }
+              ]
+            },
+            {
+              "title": "También en el celular",
+              "layout": "phone",
+              "text": "En pantallas angostas el tablero va arriba, la casa al medio y las recomendaciones debajo.",
+              "media": [
+                {
+                  "src": "assets/proyectos/agenda-de-vida/8.5-inicio.webp",
+                  "fallback": "assets/proyectos/agenda-de-vida/8.5-inicio.jpg",
+                  "alt": "Tablero del día en el celular",
+                  "ratio": "195/422",
+                  "caption": "Tablero"
                 },
                 {
-                  "src": "assets/proyectos/estacionamiento/7.09-informe.webp",
-                  "fallback": "assets/proyectos/estacionamiento/7.09-informe.jpg",
-                  "alt": "Formulario para generar un informe en PDF entre dos fechas",
-                  "ratio": "195/332",
-                  "caption": "Informe PDF"
+                  "src": "assets/proyectos/agenda-de-vida/8.5-casa.webp",
+                  "fallback": "assets/proyectos/agenda-de-vida/8.5-casa.jpg",
+                  "alt": "La casa y los lugares en el celular",
+                  "ratio": "195/422",
+                  "caption": "Casa"
+                },
+                {
+                  "src": "assets/proyectos/agenda-de-vida/8.5-ahorro.webp",
+                  "fallback": "assets/proyectos/agenda-de-vida/8.5-ahorro.jpg",
+                  "alt": "Escalera al cielo en el celular",
+                  "ratio": "195/422",
+                  "caption": "Ahorro"
+                },
+                {
+                  "src": "assets/proyectos/agenda-de-vida/8.5-estudio.webp",
+                  "fallback": "assets/proyectos/agenda-de-vida/8.5-estudio.jpg",
+                  "alt": "Estudio y recomendaciones en el celular",
+                  "ratio": "195/422",
+                  "caption": "Estudio"
                 }
               ]
             }
@@ -1189,11 +1218,121 @@
           "contribution": "",
           "tools": [],
           "result": "",
-          "image": "assets/proyectos/estacionamiento/7.0-portada.webp",
+          "image": "assets/proyectos/agenda-de-vida/8.0-portada.webp",
           "gallery": [],
           "position": [
             23,
             26
+          ]
+        },
+        {
+          "id": "duibhre",
+          "title": "DUIBHRÉ",
+          "isDemo": false,
+          "type": "Aplicación web",
+          "client": "Proyecto personal",
+          "subtitle": "Grimorio de un alma: un libro digital para guardar lo que se aprende y se vive en torno a lo mágico.",
+          "intro": "DUIBHRÉ es un grimorio digital personal, pensado como un libro que se abre. Una rueda reúne seis capítulos (Naturaleza, Alquimia, Cosmos, Adivinación, Espíritu y Memorias); cada uno tiene subtemas, fichas de conocimiento con plantillas, notas propias y relaciones entre páginas. Una bitácora guarda sueños, rituales, meditaciones y tiradas, y la agenda mágica sigue las fases de la luna, los esbats y los sabbats según el hemisferio y la zona horaria. Está en construcción; el contenido de las capturas es de ejemplo.",
+          "role": "Diseño y desarrollo",
+          "context": "Proyecto personal · en construcción",
+          "years": "2026",
+          "scope": "Identidad y diseño de interfaz, estructura de contenidos y desarrollo de la aplicación",
+          "mediaBg": "#12261d",
+          "links": [],
+          "cover": {
+            "src": "assets/proyectos/duibhre/9.0-portada.webp",
+            "fallback": "assets/proyectos/duibhre/9.0-portada.jpg",
+            "alt": "DUIBHRÉ en computador: la rueda de seis capítulos sobre pergamino, con las fases de la luna arriba",
+            "ratio": "8/5"
+          },
+          "sections": [
+            {
+              "title": "Del libro cerrado a la rueda",
+              "layout": "phone",
+              "text": "La portada es un libro de cuero verde con grabados dorados. Al abrirlo aparece la rueda con los seis capítulos y, al elegir uno, se despliegan sus temas.",
+              "media": [
+                {
+                  "src": "assets/proyectos/duibhre/9.1a-portada.webp",
+                  "fallback": "assets/proyectos/duibhre/9.1a-portada.jpg",
+                  "alt": "Portada del grimorio: libro de cuero verde con grabados dorados y las fases de la luna",
+                  "ratio": "195/422",
+                  "caption": "Portada"
+                },
+                {
+                  "src": "assets/proyectos/duibhre/9.1b-rueda.webp",
+                  "fallback": "assets/proyectos/duibhre/9.1b-rueda.jpg",
+                  "alt": "La rueda con los seis capítulos: Naturaleza, Alquimia, Cosmos, Adivinación, Espíritu y Memorias",
+                  "ratio": "195/422",
+                  "caption": "Rueda de capítulos"
+                },
+                {
+                  "src": "assets/proyectos/duibhre/9.1c-naturaleza.webp",
+                  "fallback": "assets/proyectos/duibhre/9.1c-naturaleza.jpg",
+                  "alt": "Al elegir un capítulo se despliega un panel con sus temas",
+                  "ratio": "195/422",
+                  "caption": "Capítulo Naturaleza"
+                }
+              ]
+            },
+            {
+              "title": "Capítulos, fichas y notas",
+              "layout": "phone",
+              "text": "Cada capítulo reúne subtemas y páginas. Las fichas de ejemplo se copian a «Mis fichas» para completarlas con fuentes propias, y los usos tradicionales vienen con una advertencia: no son indicaciones médicas.",
+              "media": [
+                {
+                  "src": "assets/proyectos/duibhre/9.2a-herbolaria.webp",
+                  "fallback": "assets/proyectos/duibhre/9.2a-herbolaria.jpg",
+                  "alt": "Capítulo de herbolaria con subtemas y páginas",
+                  "ratio": "195/422",
+                  "caption": "Capítulo"
+                },
+                {
+                  "src": "assets/proyectos/duibhre/9.2b-ficha.webp",
+                  "fallback": "assets/proyectos/duibhre/9.2b-ficha.jpg",
+                  "alt": "Ficha de ejemplo de la lavanda, con nombre científico, etiquetas y acciones",
+                  "ratio": "195/422",
+                  "caption": "Ficha de conocimiento"
+                },
+                {
+                  "src": "assets/proyectos/duibhre/9.2c-rueda-ano.webp",
+                  "fallback": "assets/proyectos/duibhre/9.2c-rueda-ano.jpg",
+                  "alt": "Capítulo «La rueda del año» con sabbats, esbats y celebraciones",
+                  "ratio": "195/422",
+                  "caption": "Rueda del año"
+                }
+              ]
+            },
+            {
+              "title": "Agenda y escritura",
+              "layout": "phone",
+              "text": "La agenda mágica muestra fases de la luna, esbats y sabbats para el hemisferio elegido. Desde «Crear» se escribe una ficha, una entrada de bitácora o un evento.",
+              "media": [
+                {
+                  "src": "assets/proyectos/duibhre/9.3a-agenda.webp",
+                  "fallback": "assets/proyectos/duibhre/9.3a-agenda.jpg",
+                  "alt": "Agenda mágica con calendario mensual",
+                  "ratio": "195/422",
+                  "caption": "Agenda mágica"
+                },
+                {
+                  "src": "assets/proyectos/duibhre/9.3b-crear.webp",
+                  "fallback": "assets/proyectos/duibhre/9.3b-crear.jpg",
+                  "alt": "Menú para crear una ficha, una entrada de bitácora o un evento",
+                  "ratio": "195/422",
+                  "caption": "Crear"
+                }
+              ]
+            }
+          ],
+          "goal": "",
+          "contribution": "",
+          "tools": [],
+          "result": "",
+          "image": "assets/proyectos/duibhre/9.0-portada.webp",
+          "gallery": [],
+          "position": [
+            52,
+            80
           ]
         }
       ]

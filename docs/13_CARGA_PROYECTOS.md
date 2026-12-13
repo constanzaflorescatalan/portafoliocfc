@@ -90,3 +90,12 @@ Caso de estudio UX/UI armado con el material del Drive de Coni (carpeta ROBERT �
   - Portada en computador (2880 × 1800) y 9 pantallas de celular en tres secciones: Entrada y tipos de cuenta, Buscar/reservar/calificar, Panel del dueño.
   - **Sin enlace a repositorio** por ahora: el repo público incluye `db.sqlite3` con datos personales reales (teléfono y RUT). Recomendado borrarlo del repo antes de enlazarlo.
   - Año 2023 y Duoc UC según el repositorio (correo institucional de la compañera); falta confirmación de Coni.
+
+## Cambio del 13 de diciembre: Agenda de Vida y DUIBHRÉ en vez de Estacionamiento
+
+- Coni pidió **sacar Estacionamiento** y poner en su lugar **Agenda de Vida** (el «diario» en pixel art), y además agregar **DUIBHRÉ** (el grimorio de cosas mágicas). Ambos son proyectos personales de 2026, en el universo Informática. Los datos de contexto («Proyecto personal», 2026, rol «Diseño y desarrollo») son una propuesta: falta que Coni los confirme.
+- **Agenda de Vida** (artefacto privado «Agenda de Vida» en claude.ai): app en un solo archivo HTML. Se ejecutó localmente con una **partida de ejemplo** armada para la portafolio (tareas, pagos, metas y montos genéricos); no hay nombres de clientes, personas, jefes ni datos personales reales. Contiene: portada de escritorio, animación (WebP animado: tarea completada → sube de nivel → camina a otra habitación), cuatro habitaciones, escalera al cielo, tablero y cuatro capturas de celular.
+- **DUIBHRÉ** (artefacto privado «DUIBHRÉ — Grimorio de un alma»): se sirvió su copia publicada y se tomaron capturas con su contenido de ejemplo (la lavanda, etc.); no tiene datos de Coni. Portada de escritorio y ocho capturas de celular en tres secciones. Se declara «en construcción».
+- Ninguno de los dos tiene enlace público (los artefactos son privados). Cuando se decida dónde alojarlos, se agrega un botón «Ver proyecto» en `links`.
+- Se quitó **Estacionamiento** (imágenes y entrada del JSON). Queda en el historial de git por si se retoma, y la nota anterior sobre la base de datos con datos personales sigue vigente.
+- Pendiente de Coni: confirmar año y contexto, si Agenda de Vida se muestra con su nombre en la placa del personaje («CONI») y si DUIBHRÉ lleva texto de «en construcción».
