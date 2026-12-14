@@ -781,28 +781,35 @@
               "title": "Arbor Counseling Centers",
               "layout": "grid",
               "columns": 2,
-              "text": "Centro de terapia en New Jersey. Base crema y espresso, Fraunces y Figtree, puntos terracota y paneles de vidrio sobre foto. Incluye tríptico fijo del perfil, posts e historias. Nombres del equipo ocultos.",
+              "text": "Centro de terapia en New Jersey. Base crema y espresso, Fraunces y Figtree, puntos terracota y paneles de vidrio sobre foto. Incluye tríptico fijo del perfil, posts, historias y la grilla completa. Nombres del equipo ocultos.",
               "media": [
                 {
                   "src": "assets/proyectos/proust-house/9.2a-arbor-triptico.webp",
                   "fallback": "assets/proyectos/proust-house/9.2a-arbor-triptico.jpg",
-                  "alt": "Tríptico fijo de Arbor sobre fondo oscuro con el mensaje «Room to breathe» y un botón de consulta gratis",
+                  "alt": "Tríptico fijo de Arbor con la oficina real en tonos sepia y el mensaje «Room to breathe» sobre un botón de consulta gratis",
                   "ratio": "1400/907",
                   "caption": "Tríptico del perfil"
                 },
                 {
                   "src": "assets/proyectos/proust-house/9.2b-arbor-posts.webp",
                   "fallback": "assets/proyectos/proust-house/9.2b-arbor-posts.jpg",
-                  "alt": "Posts individuales de Arbor sobre fondos de foto difuminada, con preguntas, cifras y un calendario",
+                  "alt": "Nueve posts individuales de Arbor con fotos de ambiente, preguntas, cifras y un calendario",
                   "ratio": "48/67",
                   "caption": "Posts"
                 },
                 {
                   "src": "assets/proyectos/proust-house/9.2c-arbor-historias.webp",
                   "fallback": "assets/proyectos/proust-house/9.2c-arbor-historias.jpg",
-                  "alt": "Seis historias de Arbor con paneles de vidrio: consulta, seguros, ubicación y equipo",
+                  "alt": "Seis historias de Arbor con paneles de vidrio sobre foto: consulta, seguros, ubicación y equipo",
                   "ratio": "1900/709",
                   "caption": "Historias"
+                },
+                {
+                  "src": "assets/proyectos/proust-house/9.2d-arbor-perfil.webp",
+                  "fallback": "assets/proyectos/proust-house/9.2d-arbor-perfil.jpg",
+                  "alt": "Perfil de Instagram de Arbor con highlights y la grilla de posts de tres columnas",
+                  "ratio": "25/39",
+                  "caption": "Perfil y grilla"
                 }
               ]
             },

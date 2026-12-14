@@ -145,3 +145,10 @@ Caso de estudio UX/UI armado con el material del Drive de Coni (carpeta ROBERT �
 - Coni pidió el código de Agenda de Vida para mostrarlo en el portafolio. Se creó `codigo/agenda-de-vida/` con una **versión limpia** (`index.html`, `README.md` y `captura.jpg`). El proyecto tiene botón «Ver código» hacia esa carpeta en GitHub (`…/portafoliocfc/tree/main/codigo/agenda-de-vida`); **el enlace funciona cuando los cambios pasen a la rama principal**.
 - **Qué se quitó de la versión original:** los compañeros de trabajo y su oficina dibujada, los clientes y sus colores, los pagos con montos reales, las citas personales y los datos que se agregaban al migrar. Quedó con datos de ejemplo (Estudio con Cliente A/B/C, pagos genéricos). Se probó en limpio, en computador y celular, sin errores y sin ninguna de esas palabras en el texto.
 - Si Coni prefiere un repositorio propio (por ejemplo `agenda-de-vida`), basta crear uno vacío y subir esa carpeta; luego se cambia el enlace.
+
+## Cambio del 14 de diciembre (8): fotos de Arbor
+
+- Llegó el zip con las 48 fotos de los tableros Kit de Arbor. Se renderizaron de nuevo el tríptico elegido (B2), los posts, las historias y el perfil con la grilla (0 imágenes rotas). Los nombres de terapeutas siguen ocultos («Nombre»).
+- **Hay retratos profesionales de personas reales del equipo de Arbor** (6 de las 48 fotos, de la página de equipo del cliente). Aparecen en los posts, en las historias y en la portada del carrusel. Coni pidió incluir las fotos de Arbor; **falta confirmar que Arbor y las terapeutas autorizan mostrar sus caras**. Si no, se desenfocan solo esos retratos (ids `02fcab…`, `1bf7a2…`, `2087d1…`, `80df39…`, `d7deea…`, `ae15a1…`).
+- Las demás fotos (ambientes, manos, objetos, escenas) parecen imágenes generadas o de banco; no se pudo comprobar su origen.
+- Portada del proyecto rehecha con el tríptico de Arbor con fotos.
