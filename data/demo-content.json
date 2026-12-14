@@ -720,7 +720,7 @@
           "type": "Contenido para redes con IA",
           "client": "Proust House (agencia)",
           "subtitle": "Sistemas visuales de Instagram hechos con IA para tres clientes de la agencia: una escuela Montessori, un centro de terapia y un espacio de juego.",
-          "intro": "Proust House es una agencia con clientes en Estados Unidos. Para tres de ellos armé con IA (Claude Design) un sistema visual de Instagram: colores, tipografías, plantillas de posts, carruseles, historias y un tríptico fijo para el perfil, para que cada pieza nueva salga con el mismo lenguaje. Las capturas no incluyen las fotos reales de los clientes.",
+          "intro": "Proust House es una agencia con clientes en Estados Unidos. Para tres de ellos armé con IA (Claude Design) un sistema visual de Instagram: colores, tipografías, plantillas de posts, carruseles, historias y un tríptico fijo para el perfil, para que cada pieza nueva salga con el mismo lenguaje.",
           "role": "Diseñadora Gráfica y Digital",
           "context": "Agencia · tres clientes",
           "years": "2026",
@@ -796,7 +796,7 @@
               "title": "Imagination Station",
               "layout": "grid",
               "columns": 2,
-              "text": "Espacio de juego y fiestas en Texas. Fondos crema y rosa empolvado, títulos en Bebas Neue, manchas orgánicas como los murales del salón y anillos de texto en los highlights.",
+              "text": "Espacio de juego y fiestas en Texas. Fondos crema y rosa empolvado, títulos en Bebas Neue, manchas orgánicas como los murales del salón y anillos de texto en los highlights. Carruseles para Open Play y cumpleaños.",
               "media": [
                 {
                   "src": "assets/proyectos/proust-house/9.3a-imagination-kit.webp",
@@ -818,6 +818,13 @@
                   "alt": "Carrusel Open Play de Imagination Station en seis láminas, con manchas orgánicas y precios",
                   "ratio": "950/339",
                   "caption": "Carrusel Open Play"
+                },
+                {
+                  "src": "assets/proyectos/proust-house/9.3e-imagination-cumple.webp",
+                  "fallback": "assets/proyectos/proust-house/9.3e-imagination-cumple.jpg",
+                  "alt": "Carrusel de cumpleaños de Imagination Station con fotos de la mesa de fiesta, precios y horarios",
+                  "ratio": "950/339",
+                  "caption": "Carrusel de cumpleaños"
                 },
                 {
                   "src": "assets/proyectos/proust-house/9.3d-imagination-perfil.webp",

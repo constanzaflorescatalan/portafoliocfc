@@ -122,3 +122,9 @@ Caso de estudio UX/UI armado con el material del Drive de Coni (carpeta ROBERT �
 
 - **DUIBHRÉ:** botón «Ver código» hacia `github.com/constanzaflorescatalan/duibhre` (repositorio público de Coni). Se revisó antes de enlazar: sin correos, teléfonos, claves ni datos personales. Stack real (de `package.json`): React, TypeScript, Vite, Dexie (IndexedDB), Zod, Vitest (más date-fns y astronomy-engine). Texto de alcance actualizado.
 - **Agenda de Vida:** no tiene repositorio. Es un solo archivo HTML y **su versión original trae datos reales por defecto** (nombres de compañeros de trabajo y de clientes, pagos, citas), así que **no debe subirse tal cual a un GitHub público**. Pendiente de Coni: decidir si se prepara una versión limpia con datos de ejemplo para publicar en un repositorio nuevo.
+
+## Cambio del 14 de diciembre (4): fotos de Imagination Station
+
+- Segundo zip de Coni con las fotos de **SPM (14)** e **Imagination Station (23)**. **Arbor sigue sin fotos** (115, van aparte).
+- **Imagination Station** se volvió a renderizar con sus fotos (0 imágenes rotas) y se agregó el carrusel de cumpleaños. Las fotos parecen generadas con IA (estilo uniforme, sin personas reales), pero **falta que Coni lo confirme**; por eso el texto de la página no lo afirma.
+- **SPM: fotos NO incluidas en el sitio.** Muestran caras de niños y niñas identificables (parecen de banco de imágenes, sin confirmar). Como el repositorio es público, no se subieron. Los tableros de SPM siguen sin foto. Pendiente de Coni: si tiene permiso del cliente para mostrarlas, o si se usan versiones con las caras ocultas.
