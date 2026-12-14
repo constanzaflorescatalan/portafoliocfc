@@ -118,6 +118,7 @@ export function ProjectCaseStudy({ world, projectId, onBack, onNavigate }: Props
                   ['Contexto', project.context],
                   ['Años', project.years],
                   ['Alcance', project.scope],
+                  ['Herramientas', project.tools.join(' · ')],
                 ]
                   .filter(([, v]) => v)
                   .map(([label, value]) => (

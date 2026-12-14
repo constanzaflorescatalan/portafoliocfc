@@ -125,6 +125,106 @@
               ]
             },
             {
+              "title": "Pan Dúo",
+              "layout": "grid",
+              "columns": 3,
+              "text": "Bolsa dividida en azul y café: lo rico del pan blanco y lo saludable del integral. Mismo sistema en pan pita, molde de 585 g y XL de 760 g, con sellos de beneficios y un personaje.",
+              "media": [
+                {
+                  "src": "assets/proyectos/castano/1.4a-pan-pita-duo.webp",
+                  "fallback": "assets/proyectos/castano/1.4a-pan-pita-duo.jpg",
+                  "alt": "Envase del Pan Pita Dúo de 8 unidades, bolsa dividida en azul y café con un personaje redondo",
+                  "ratio": "1/1",
+                  "caption": "Pan Pita Dúo"
+                },
+                {
+                  "src": "assets/proyectos/castano/1.4b-pan-duo-585.webp",
+                  "fallback": "assets/proyectos/castano/1.4b-pan-duo-585.jpg",
+                  "alt": "Envase del Pan Dúo de molde de 585 g con una rebanada sonriente de personaje",
+                  "ratio": "1/1",
+                  "caption": "Pan Dúo 585 g"
+                },
+                {
+                  "src": "assets/proyectos/castano/1.4c-pan-duo-xl.webp",
+                  "fallback": "assets/proyectos/castano/1.4c-pan-duo-xl.jpg",
+                  "alt": "Envase del Pan Dúo XL de 760 g con la promoción «30 % más»",
+                  "ratio": "1/1",
+                  "caption": "Pan Dúo XL 760 g"
+                }
+              ]
+            },
+            {
+              "title": "Packaging Kingsbury",
+              "layout": "sequence",
+              "text": "Trasera de «El pan perfecto»: calorías por rebanada, sellos de beneficios y tabla nutricional ordenados en bandas azul y amarillo. Abajo, la prueba impresa.",
+              "media": [
+                {
+                  "src": "assets/proyectos/castano/1.5a-kingsbury-trasera.webp",
+                  "fallback": "assets/proyectos/castano/1.5a-kingsbury-trasera.jpg",
+                  "alt": "Trasera de Kingsbury «El pan perfecto» con 45 calorías por rebanada, sellos de beneficios y tabla nutricional",
+                  "ratio": "1007/1280",
+                  "caption": "Trasera Kingsbury"
+                },
+                {
+                  "src": "assets/proyectos/castano/1.5b-kingsbury-impresion.webp",
+                  "fallback": "assets/proyectos/castano/1.5b-kingsbury-impresion.jpg",
+                  "alt": "Pruebas impresas de Kingsbury sobre mesa: trasera del pan de molde y frente del Pan Pita Perfecto",
+                  "ratio": "3/4",
+                  "caption": "Prueba impresa"
+                }
+              ]
+            },
+            {
+              "title": "De la pantalla a la imprenta",
+              "layout": "grid",
+              "columns": 3,
+              "text": "Pruebas de impresión en kraft y película. Se revisan el color Pantone, los sellos, el código de barras y el QR antes de producir.",
+              "media": [
+                {
+                  "src": "assets/proyectos/castano/1.6a-hallulla-detalle.webp",
+                  "fallback": "assets/proyectos/castano/1.6a-hallulla-detalle.jpg",
+                  "alt": "Prueba impresa del Pan Hallulla en kraft con código de barras, QR y sello de reciclaje",
+                  "ratio": "9/16",
+                  "caption": "Pan Hallulla"
+                },
+                {
+                  "src": "assets/proyectos/castano/1.6b-hallulla-pruebas.webp",
+                  "fallback": "assets/proyectos/castano/1.6b-hallulla-pruebas.jpg",
+                  "alt": "Pruebas de Pan Hallulla en tres tamaños de bolsa, mínimo, estándar y máximo",
+                  "ratio": "9/16",
+                  "caption": "Hallulla: tamaños"
+                },
+                {
+                  "src": "assets/proyectos/castano/1.6c-hot-dog.webp",
+                  "fallback": "assets/proyectos/castano/1.6c-hot-dog.jpg",
+                  "alt": "Prueba de la etiqueta del Pan Hot Dog sobre su pliego",
+                  "ratio": "124/79",
+                  "caption": "Pan Hot Dog"
+                },
+                {
+                  "src": "assets/proyectos/castano/1.6d-cinnamon-roll.webp",
+                  "fallback": "assets/proyectos/castano/1.6d-cinnamon-roll.jpg",
+                  "alt": "Etiqueta impresa del Cinnamon Roll de canela, 2 unidades de 180 g",
+                  "ratio": "81/100",
+                  "caption": "Cinnamon Roll"
+                },
+                {
+                  "src": "assets/proyectos/castano/1.6e-platos-preparados.webp",
+                  "fallback": "assets/proyectos/castano/1.6e-platos-preparados.jpg",
+                  "alt": "Pliego de etiquetas amarillas de platos preparados: chapsui de pollo, espirales boloñesa y charquicán vegetariano",
+                  "ratio": "3/4",
+                  "caption": "Platos preparados"
+                },
+                {
+                  "src": "assets/proyectos/castano/1.6f-film-duo.webp",
+                  "fallback": "assets/proyectos/castano/1.6f-film-duo.jpg",
+                  "alt": "Film impreso del Pan Dúo extendido sobre una mesa, con las bolsas azul y café",
+                  "ratio": "9/16",
+                  "caption": "Film del Pan Dúo"
+                }
+              ]
+            },
+            {
               "title": "Punto de venta",
               "layout": "strip",
               "text": "Exhibidor para el lanzamiento del Pan Blanco XL de 770 g, con un 35 % más de producto. La pieza se instaló en supermercados y lleva la promoción al tono cercano de la marca con el mensaje «Nuestro cariño es cada vez más grande».",
@@ -183,7 +283,11 @@
           ],
           "goal": "",
           "contribution": "",
-          "tools": [],
+          "tools": [
+            "Adobe Illustrator",
+            "Pantone",
+            "Render 3D"
+          ],
           "result": "",
           "image": "assets/proyectos/castano/1.1a-vaso-arte-plano.webp",
           "gallery": [],
@@ -212,8 +316,8 @@
           },
           "sections": [
             {
-              "title": "",
-              "text": "",
+              "title": "Portada",
+              "text": "Ilustración de ciudad en tonos azules con toda la línea de panes al frente.",
               "layout": "feature",
               "media": [
                 {
@@ -226,8 +330,8 @@
               ]
             },
             {
-              "title": "",
-              "text": "",
+              "title": "Mes a mes",
+              "text": "Cada mes toma el color de un producto y suma una receta de sándwich con un QR para verla completa.",
               "layout": "grid",
               "columns": 3,
               "media": [
@@ -255,8 +359,8 @@
               ]
             },
             {
-              "title": "",
-              "text": "",
+              "title": "Contraportada",
+              "text": "Cierra con el pan Hi Low en verde, el lanzamiento que abre el año.",
               "layout": "feature",
               "media": [
                 {
@@ -269,7 +373,7 @@
             },
             {
               "title": "Animaciones para redes",
-              "text": "",
+              "text": "Piezas cortas para redes: Pan Perfecto, el integral Wholegrain y la versión 50/50, mitad integral y mitad blanco.",
               "layout": "grid",
               "columns": 4,
               "media": [
@@ -769,7 +873,14 @@
           ],
           "goal": "",
           "contribution": "",
-          "tools": [],
+          "tools": [
+            "Ionic",
+            "Angular",
+            ".NET Core",
+            "Azure",
+            "PostgreSQL",
+            "Firebase"
+          ],
           "result": "",
           "image": "assets/proyectos/grado-cerrado/4.0-portada.webp",
           "gallery": [],
@@ -922,7 +1033,9 @@
           ],
           "goal": "",
           "contribution": "",
-          "tools": [],
+          "tools": [
+            "Figma"
+          ],
           "result": "",
           "image": "assets/proyectos/r-medy/5.00-portada.webp",
           "gallery": [],
@@ -1216,7 +1329,12 @@
           ],
           "goal": "",
           "contribution": "",
-          "tools": [],
+          "tools": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "SVG (pixel art)"
+          ],
           "result": "",
           "image": "assets/proyectos/agenda-de-vida/8.0-portada.webp",
           "gallery": [],
@@ -1326,7 +1444,11 @@
           ],
           "goal": "",
           "contribution": "",
-          "tools": [],
+          "tools": [
+            "React",
+            "Vite",
+            "CSS"
+          ],
           "result": "",
           "image": "assets/proyectos/duibhre/9.0-portada.webp",
           "gallery": [],

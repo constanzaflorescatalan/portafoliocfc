@@ -99,3 +99,11 @@ Caso de estudio UX/UI armado con el material del Drive de Coni (carpeta ROBERT �
 - Ninguno de los dos tiene enlace público (los artefactos son privados). Cuando se decida dónde alojarlos, se agrega un botón «Ver proyecto» en `links`.
 - Se quitó **Estacionamiento** (imágenes y entrada del JSON). Queda en el historial de git por si se retoma, y la nota anterior sobre la base de datos con datos personales sigue vigente.
 - Pendiente de Coni: confirmar año y contexto, si Agenda de Vida se muestra con su nombre en la placa del personaje («CONI») y si DUIBHRÉ lleva texto de «en construcción».
+
+## Cambio del 14 de diciembre: más Castaño, textos faltantes y herramientas
+
+- **Castaño** (imágenes nuevas de Coni): se agregaron tres secciones. **Pan Dúo** (renders del pan pita, molde 585 g y XL 760 g), **Packaging Kingsbury** (trasera «El pan perfecto» y prueba impresa) y **De la pantalla a la imprenta** (pruebas de Pan Hallulla, Hot Dog, Cinnamon Roll, platos preparados y film del Pan Dúo).
+- **Imágenes dejadas fuera a propósito:** las que muestran nombres o firmas de terceros (ejecutivo de la imprenta, firma manuscrita con nombre y fecha), pantallas fotografiadas con poca nitidez y duplicados. En la foto del Cinnamon Roll se recortó la etiqueta para sacar objetos personales del escritorio.
+- **Kingsbury 2022:** se completaron los textos que faltaban (portada, mes a mes, contraportada y animaciones), cortos y directos.
+- **Herramientas:** el caso ahora muestra «Herramientas» solo cuando hay datos. Cargadas las que se pueden comprobar: Castaño (Illustrator, Pantone, render 3D), Grado Cerrado (Ionic, Angular, .NET Core, Azure, PostgreSQL, Firebase), R·MEDY (Figma), Agenda de Vida (HTML, CSS, JavaScript, SVG) y DUIBHRÉ (React, Vite, CSS). Faltan Kingsbury, Hijas del Caldero y Vancouver Laser: pendiente de Coni.
+- **Head y Calu con IA:** pendiente. En el Drive no apareció material de IA de esas marcas (solo carpetas «IA …» de decoración de espacios y una propuesta de servicios con precios, que no se usa).
