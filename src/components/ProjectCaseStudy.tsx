@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { CSSProperties } from 'react';
 import { PROJECTS } from '../data/content';
 import { isReady } from '../data/content';
+import { CodeBlock } from './CodeBlock';
 import type { Project } from '../data/content';
 import { WORLDS } from '../data/site';
 import { asset } from '../lib/asset';
@@ -171,11 +172,12 @@ export function ProjectCaseStudy({ world, projectId, onBack, onNavigate }: Props
               // Solo piezas cargadas: lo pendiente (ej. videos que irán a Vimeo) no aparece.
               const media = section.media.filter(isReady);
               const extra = section.extra?.media.filter(isReady) ?? [];
-              if (!media.length && !extra.length) return null;
+              const code = section.code ?? [];
+              if (!media.length && !extra.length && !code.length) return null;
               const hasText = Boolean(section.title || section.text);
               return (
                 <section
-                  key={section.title || media[0]?.src}
+                  key={section.title || media[0]?.src || code[0]?.file}
                   className={`case__section${hasText ? '' : ' case__section--bare'}`}
                   aria-label={section.title || undefined}
                 >
@@ -193,6 +195,13 @@ export function ProjectCaseStudy({ world, projectId, onBack, onNavigate }: Props
                       >
                         {media.map((m) => (
                           <CaseMedia key={m.src || m.vimeo} media={m} bg={project.mediaBg} />
+                        ))}
+                      </div>
+                    )}
+                    {code.length > 0 && (
+                      <div className="case__code">
+                        {code.map((c) => (
+                          <CodeBlock key={c.file} snippet={c} />
                         ))}
                       </div>
                     )}

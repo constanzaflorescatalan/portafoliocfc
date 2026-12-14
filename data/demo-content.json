@@ -1456,6 +1456,25 @@
                   "caption": "Estudio"
                 }
               ]
+            },
+            {
+              "title": "Por dentro: el guardado",
+              "layout": "feature",
+              "text": "Cada cambio se guarda en el navegador y, si hay cuenta, también en la nube. Los pagos vencen el último día hábil del mes, con feriados de Chile.",
+              "media": [],
+              "code": [
+                {
+                  "file": "codigo/agenda-de-vida/index.html",
+                  "language": "JavaScript",
+                  "text": "// Cada cambio se guarda en el navegador y, si hay cuenta, también en la nube.\nasync function doSave() {\n  try { localStorage.setItem('agenda-vida', JSON.stringify(S)); } catch (e) {}\n  if (docRef) {\n    try {\n      await docRef.set({ s: S, t: Date.now() });\n      status('Partida guardada en tu cuenta.');\n    } catch (e) {\n      status('No se pudo guardar en tu cuenta; quedó solo en este navegador.');\n    }\n  } else status('Guardando solo en este navegador.');\n}",
+                  "note": "Extracto con formato para leerlo mejor; el original va en una sola línea."
+                },
+                {
+                  "file": "codigo/agenda-de-vida/index.html",
+                  "language": "JavaScript",
+                  "text": "// Los pagos vencen el último día hábil del mes: sin fines de semana ni feriados de Chile.\nconst lastBiz = (d) => {\n  const x = new Date(d.getFullYear(), d.getMonth() + 1, 0);\n  while (x.getDay() == 0 || x.getDay() == 6 || isHol(x)) x.setDate(x.getDate() - 1);\n  return x;\n};"
+                }
+              ]
             }
           ],
           "goal": "",
@@ -1574,6 +1593,26 @@
                   "alt": "Menú para crear una ficha, una entrada de bitácora o un evento",
                   "ratio": "195/422",
                   "caption": "Crear"
+                }
+              ]
+            },
+            {
+              "title": "Por dentro: los datos",
+              "layout": "feature",
+              "text": "Todo vive en el navegador, sin servidor: IndexedDB con Dexie. Los eventos se validan con Zod y se guardan en UTC con su zona horaria.",
+              "media": [],
+              "code": [
+                {
+                  "file": "src/data/db.ts",
+                  "language": "TypeScript",
+                  "text": "import Dexie, { type EntityTable } from 'dexie';\n\nexport class DuibhreDB extends Dexie {\n  entries!: EntityTable<GrimorioEntry, 'id'>;\n  journal!: EntityTable<JournalRecord, 'id'>;\n  events!: EntityTable<CalendarEvent, 'id'>;\n  blobs!: EntityTable<StoredBlob, 'id'>;\n  preferences!: EntityTable<Preferences & { id: 'local' }, 'id'>;\n\n  constructor() {\n    super('duibhre');\n    this.version(1).stores({\n      entries: 'id, chapterId, subtopicId, status, isFavorite, updatedAt, *tags, *relatedEntryIds',\n      journal: 'id, kind, date, updatedAt, *linkedEntryIds, *tags',\n      events: 'id, kind, startAt, linkedEntryId, linkedRecordId',\n      blobs: 'id, createdAt',\n      preferences: 'id',\n    });\n  }\n}\n\nexport const db = new DuibhreDB();",
+                  "note": "Las imágenes se guardan como Blob, nunca como texto en localStorage."
+                },
+                {
+                  "file": "src/data/repositories/events.ts",
+                  "language": "TypeScript",
+                  "text": "export async function listEventsBetween(startISO: string, endISO: string): Promise<CalendarEvent[]> {\n  const events = await db.events.where('startAt').between(startISO, endISO, true, true).toArray();\n  return events.sort((a, b) => a.startAt.localeCompare(b.startAt));\n\n  'personal',\n] as const satisfies readonly EventKind[];\n\nconst wall = z.string().regex(/^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2})?$/, 'La fecha no es válida.');\n\nexport const eventInputSchema = z\n  .object({\n    title: z.string().trim().min(1, 'El título es obligatorio.').max(200),\n    kind: z.enum(kinds),\n    /** Hora de pared en `timeZone` («YYYY-MM-DDTHH:mm»). */\n    start: wall,\n    end: wall.optional(),\n    timeZone: z.string().refine(isValidTimeZone, 'Zona horaria no válida.'),\n    linkedEntryId: z.string().optional(),\n    linkedRecordId: z.string().optional(),\n    notes: z.string().trim().max(5000).optional(),\n    remind: wall.optional(),\n  })\n  .refine((v) => !v.end || v.end >= v.start, {\n    message: 'El término no puede ser antes del inicio.',\n    path: ['end'],\n  });\n\nexport type EventInput = z.infer<typeof eventInputSchema>;",
+                  "note": "Lectura por rango de fechas y validación de cada evento antes de guardarlo."
                 }
               ]
             }

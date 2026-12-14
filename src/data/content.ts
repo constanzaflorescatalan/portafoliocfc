@@ -66,6 +66,17 @@ export type ProjectMedia = {
 
 export type MediaLayout = 'feature' | 'sequence' | 'grid' | 'strip' | 'phone' | 'row' | 'small';
 
+/** Extracto de código real que se muestra en la página del proyecto. */
+export type CodeSnippet = {
+  /** Ruta o nombre del archivo de origen. */
+  file: string;
+  /** Lenguaje, solo como etiqueta (ej. «TypeScript»). */
+  language: string;
+  text: string;
+  /** Una línea que explica qué hace el extracto. */
+  note?: string;
+};
+
 export type ProjectSection = {
   /** Vacíos = bloque solo de imágenes (sin texto). */
   title: string;
@@ -76,6 +87,8 @@ export type ProjectSection = {
   media: ProjectMedia[];
   /** Segundo grupo bajo el primero (ej. fila de acondicionadores, fotos originales chicas). */
   extra?: { layout: MediaLayout; columns?: number; media: ProjectMedia[] };
+  /** Extractos de código bajo las piezas (o solos, si no hay piezas). */
+  code?: CodeSnippet[];
 };
 
 /** Una pieza se muestra solo si ya tiene imagen o video; las pendientes no aparecen en la web. */

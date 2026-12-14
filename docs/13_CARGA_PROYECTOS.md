@@ -152,3 +152,10 @@ Caso de estudio UX/UI armado con el material del Drive de Coni (carpeta ROBERT �
 - **Hay retratos profesionales de personas reales del equipo de Arbor** (6 de las 48 fotos, de la página de equipo del cliente). Aparecen en los posts, en las historias y en la portada del carrusel. Coni pidió incluir las fotos de Arbor; **falta confirmar que Arbor y las terapeutas autorizan mostrar sus caras**. Si no, se desenfocan solo esos retratos (ids `02fcab…`, `1bf7a2…`, `2087d1…`, `80df39…`, `d7deea…`, `ae15a1…`).
 - Las demás fotos (ambientes, manos, objetos, escenas) parecen imágenes generadas o de banco; no se pudo comprobar su origen.
 - Portada del proyecto rehecha con el tríptico de Arbor con fotos.
+
+## Cambio del 14 de diciembre (9): código visible en la página
+
+- Coni pidió que el código **se vea en la página**, «aunque sea un pedacito del back». Las secciones de proyecto ahora pueden llevar extractos de código (`code` en el JSON: archivo, lenguaje, texto y una nota). Componente `CodeBlock`: panel plano, colores apagados, se recorre con teclado y no genera scroll horizontal de la página en celular.
+- **DUIBHRÉ, «Por dentro: los datos»:** `src/data/db.ts` (base local con Dexie/IndexedDB) y `src/data/repositories/events.ts` (lectura por fechas y validación con Zod). Son extractos reales del repositorio, sin cambios.
+- **Agenda de Vida, «Por dentro: el guardado»:** guardado en navegador y nube con respaldo, y cálculo del último día hábil con feriados de Chile. Son extractos reales **reformateados** (el original va en una sola línea), y la nota lo dice.
+- Pendiente de Coni: si quiere un extracto del backend de Grado Cerrado (.NET). Hay que revisar en el repositorio de Astrid qué parte escribió ella.
