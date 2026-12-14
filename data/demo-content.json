@@ -1324,7 +1324,12 @@
           "years": "2026",
           "scope": "Diseño de interfaz y pixel art, lógica del juego, recordatorios, guardado en la cuenta y versión para celular",
           "mediaBg": "#14122a",
-          "links": [],
+          "links": [
+            {
+              "label": "Ver código",
+              "href": "https://github.com/constanzaflorescatalan/portafoliocfc/tree/main/codigo/agenda-de-vida"
+            }
+          ],
           "cover": {
             "src": "assets/proyectos/agenda-de-vida/8.0-portada.webp",
             "fallback": "assets/proyectos/agenda-de-vida/8.0-portada.jpg",

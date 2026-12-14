@@ -139,3 +139,9 @@ Caso de estudio UX/UI armado con el material del Drive de Coni (carpeta ROBERT �
 ## Cambio del 14 de diciembre (6): equilibrio entre los tres clientes
 
 - Coni dijo que había demasiado de SPM comparado con los otros dos. SPM pasó de 9 piezas a 4 (posts, historias, kit y un carrusel), frente a 3 de Arbor y 5 de Imagination Station. Se quitaron del sitio el mapa de tres preguntas, los posts de comidas y visita y los carruseles de comidas y visita (siguen en el historial de git).
+
+## Cambio del 14 de diciembre (7): código de Agenda de Vida
+
+- Coni pidió el código de Agenda de Vida para mostrarlo en el portafolio. Se creó `codigo/agenda-de-vida/` con una **versión limpia** (`index.html`, `README.md` y `captura.jpg`). El proyecto tiene botón «Ver código» hacia esa carpeta en GitHub (`…/portafoliocfc/tree/main/codigo/agenda-de-vida`); **el enlace funciona cuando los cambios pasen a la rama principal**.
+- **Qué se quitó de la versión original:** los compañeros de trabajo y su oficina dibujada, los clientes y sus colores, los pagos con montos reales, las citas personales y los datos que se agregaban al migrar. Quedó con datos de ejemplo (Estudio con Cliente A/B/C, pagos genéricos). Se probó en limpio, en computador y celular, sin errores y sin ninguna de esas palabras en el texto.
+- Si Coni prefiere un repositorio propio (por ejemplo `agenda-de-vida`), basta crear uno vacío y subir esa carpeta; luego se cambia el enlace.
