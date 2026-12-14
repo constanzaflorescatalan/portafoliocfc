@@ -1452,9 +1452,14 @@
           "role": "Diseño y desarrollo",
           "context": "Proyecto personal · en construcción",
           "years": "2026",
-          "scope": "Identidad y diseño de interfaz, estructura de contenidos y desarrollo de la aplicación",
+          "scope": "Identidad y diseño de interfaz, estructura de contenidos y front-end mobile-first: datos guardados en el dispositivo (IndexedDB) y pruebas automáticas",
           "mediaBg": "#12261d",
-          "links": [],
+          "links": [
+            {
+              "label": "Ver código",
+              "href": "https://github.com/constanzaflorescatalan/duibhre"
+            }
+          ],
           "cover": {
             "src": "assets/proyectos/duibhre/9.0-portada.webp",
             "fallback": "assets/proyectos/duibhre/9.0-portada.jpg",
@@ -1544,8 +1549,11 @@
           "contribution": "",
           "tools": [
             "React",
+            "TypeScript",
             "Vite",
-            "CSS"
+            "Dexie (IndexedDB)",
+            "Zod",
+            "Vitest"
           ],
           "result": "",
           "image": "assets/proyectos/duibhre/9.0-portada.webp",

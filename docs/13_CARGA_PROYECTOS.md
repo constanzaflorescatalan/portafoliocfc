@@ -117,3 +117,8 @@ Caso de estudio UX/UI armado con el material del Drive de Coni (carpeta ROBERT �
 - **Nombres ocultos:** en los tableros de Arbor elegidos aparecían nombres de terapeutas; se reemplazaron por «Nombre» al renderizar (el diseño original no se modificó).
 - **Kingsbury** deja de ser un proyecto aparte: su calendario 2022 (portada, mes a mes, contraportada) y sus animaciones pasaron a Castaño, junto a «Packaging Kingsbury». Las imágenes siguen en `public/assets/proyectos/kingsbury-calendario-2022/`.
 - Pendiente de Coni: confirmar año («2026») y contexto («Agencia · tres clientes»), y si en las fotos reales de cada cliente hay permiso para mostrarlas.
+
+## Cambio del 14 de diciembre (3): código de DUIBHRÉ y Agenda de Vida
+
+- **DUIBHRÉ:** botón «Ver código» hacia `github.com/constanzaflorescatalan/duibhre` (repositorio público de Coni). Se revisó antes de enlazar: sin correos, teléfonos, claves ni datos personales. Stack real (de `package.json`): React, TypeScript, Vite, Dexie (IndexedDB), Zod, Vitest (más date-fns y astronomy-engine). Texto de alcance actualizado.
+- **Agenda de Vida:** no tiene repositorio. Es un solo archivo HTML y **su versión original trae datos reales por defecto** (nombres de compañeros de trabajo y de clientes, pagos, citas), así que **no debe subirse tal cual a un GitHub público**. Pendiente de Coni: decidir si se prepara una versión limpia con datos de ejemplo para publicar en un repositorio nuevo.
