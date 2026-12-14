@@ -128,3 +128,10 @@ Caso de estudio UX/UI armado con el material del Drive de Coni (carpeta ROBERT �
 - Segundo zip de Coni con las fotos de **SPM (14)** e **Imagination Station (23)**. **Arbor sigue sin fotos** (115, van aparte).
 - **Imagination Station** se volvió a renderizar con sus fotos (0 imágenes rotas) y se agregó el carrusel de cumpleaños. Las fotos parecen generadas con IA (estilo uniforme, sin personas reales), pero **falta que Coni lo confirme**; por eso el texto de la página no lo afirma.
 - **SPM: fotos NO incluidas en el sitio.** Muestran caras de niños y niñas identificables (parecen de banco de imágenes, sin confirmar). Como el repositorio es público, no se subieron. Los tableros de SPM siguen sin foto. Pendiente de Coni: si tiene permiso del cliente para mostrarlas, o si se usan versiones con las caras ocultas.
+
+## Cambio del 14 de diciembre (5): más piezas de SPM, fotos con caras desenfocadas
+
+- Coni pidió mostrar más cosas de SPM. Se sumaron tres carruseles de seis láminas (método, comidas incluidas y visita en persona), dos posts más (comidas y visita) y una propuesta de historias, además del kit con sus fotos.
+- **Fotos con caras de niños: desenfocadas** (9 de 14, desenfoque fuerte antes de renderizar). Se conservan solo las que no muestran caras: el edificio de la escuela, la vianda, la mesa con vasos de colores y niños de espaldas. El texto del proyecto lo dice. Los originales no se tocan ni se suben al repositorio.
+- **No se usaron** los tableros «con foto» (`D*-fotos`) ni los que tienen textos pendientes entre corchetes (por ejemplo «[dirección]», «[hora]»).
+- Pendiente de Coni: si tiene permiso del cliente para mostrar las fotos sin desenfocar.
