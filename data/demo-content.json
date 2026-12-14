@@ -748,32 +748,11 @@
                   "caption": "Posts"
                 },
                 {
-                  "src": "assets/proyectos/proust-house/9.1d-spm-posts-comidas.webp",
-                  "fallback": "assets/proyectos/proust-house/9.1d-spm-posts-comidas.jpg",
-                  "alt": "Dos posts de SPM sobre las comidas incluidas: lista de tareas tachadas y una encuesta con la foto de la mesa",
-                  "ratio": "500/469",
-                  "caption": "Posts · comidas"
-                },
-                {
-                  "src": "assets/proyectos/proust-house/9.1e-spm-posts-visita.webp",
-                  "fallback": "assets/proyectos/proust-house/9.1e-spm-posts-visita.jpg",
-                  "alt": "Dos posts de SPM sobre la visita en persona: qué traer y cómo encontrar la escuela",
-                  "ratio": "500/469",
-                  "caption": "Posts · visita"
-                },
-                {
                   "src": "assets/proyectos/proust-house/9.1f-spm-historias.webp",
                   "fallback": "assets/proyectos/proust-house/9.1f-spm-historias.jpg",
                   "alt": "Tres propuestas de historias de SPM: anuncio, encuesta y foto con enlace al tour",
                   "ratio": "1000/871",
                   "caption": "Historias"
-                },
-                {
-                  "src": "assets/proyectos/proust-house/9.1b-spm-preguntas.webp",
-                  "fallback": "assets/proyectos/proust-house/9.1b-spm-preguntas.jpg",
-                  "alt": "Mapa de las tres preguntas de SPM, qué es, para quién es y por qué SPM, con un color por carrusel",
-                  "ratio": "1100/1411",
-                  "caption": "Tres preguntas"
                 },
                 {
                   "src": "assets/proyectos/proust-house/9.1c-spm-kit.webp",
@@ -785,9 +764,9 @@
               ]
             },
             {
-              "title": "SPM · Carruseles",
+              "title": "SPM · Carrusel",
               "layout": "feature",
-              "text": "Carruseles de seis láminas. La portada es una pregunta de las familias y todos cierran con una invitación a la visita.",
+              "text": "Carrusel de seis láminas. La portada es una pregunta de las familias y cierra con una invitación a la visita.",
               "media": [
                 {
                   "src": "assets/proyectos/proust-house/9.1g-spm-carrusel-metodo.webp",
@@ -795,20 +774,6 @@
                   "alt": "Carrusel de seis láminas de SPM sobre el método Montessori, con línea de tiempo y cierre con llamado a la visita",
                   "ratio": "950/339",
                   "caption": "Carrusel · el método"
-                },
-                {
-                  "src": "assets/proyectos/proust-house/9.1h-spm-carrusel-comidas.webp",
-                  "fallback": "assets/proyectos/proust-house/9.1h-spm-carrusel-comidas.jpg",
-                  "alt": "Carrusel de seis láminas de SPM sobre las comidas incluidas, con una foto de la vianda",
-                  "ratio": "950/339",
-                  "caption": "Carrusel · comidas"
-                },
-                {
-                  "src": "assets/proyectos/proust-house/9.1i-spm-carrusel-visita.webp",
-                  "fallback": "assets/proyectos/proust-house/9.1i-spm-carrusel-visita.jpg",
-                  "alt": "Carrusel de seis láminas de SPM para invitar a una visita en persona, con la foto de la escuela",
-                  "ratio": "950/339",
-                  "caption": "Carrusel · visita"
                 }
               ]
             },

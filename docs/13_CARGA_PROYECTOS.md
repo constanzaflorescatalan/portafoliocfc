@@ -135,3 +135,7 @@ Caso de estudio UX/UI armado con el material del Drive de Coni (carpeta ROBERT �
 - **Fotos con niños sin desenfocar:** primero se publicaron con las caras desenfocadas; después Coni escribió «ponlas si tenemos el permiso» (se entendió como que el permiso existe). **Falta confirmarlo con claridad**: el repositorio es público, así que si el cliente no autoriza, hay que volver a la versión desenfocada (el script de render la genera) y rehacer el historial de las imágenes.
 - **No se usaron** los tableros «con foto» (`D*-fotos`) ni los que tienen textos pendientes entre corchetes (por ejemplo «[dirección]», «[hora]»).
 - **Arbor sigue sin fotos:** el zip pedido al otro Claude no las trae. Hay 48 para los tableros Kit; están pendientes.
+
+## Cambio del 14 de diciembre (6): equilibrio entre los tres clientes
+
+- Coni dijo que había demasiado de SPM comparado con los otros dos. SPM pasó de 9 piezas a 4 (posts, historias, kit y un carrusel), frente a 3 de Arbor y 5 de Imagination Station. Se quitaron del sitio el mapa de tres preguntas, los posts de comidas y visita y los carruseles de comidas y visita (siguen en el historial de git).
