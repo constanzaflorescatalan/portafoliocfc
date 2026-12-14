@@ -28,10 +28,10 @@
           "type": "Packaging y punto de venta",
           "client": "Castaño",
           "subtitle": "Packaging, envases y punto de venta para una panadería con 90 años de historia.",
-          "intro": "Como Líder de Diseño de Castaño, estuve a cargo de la gráfica que acompaña a la marca en sus tiendas, en el supermercado y en redes sociales. El desafío era conservar la calidez de una panadería tradicional chilena y, al mismo tiempo, darle una imagen actual y consistente a toda su línea de productos.",
+          "intro": "Como Líder de Diseño de Castaño, estuve a cargo de la gráfica que acompaña a la marca en sus tiendas, en el supermercado y en redes sociales. El desafío era conservar la calidez de una panadería tradicional chilena y, al mismo tiempo, darle una imagen actual y consistente a toda su línea de productos. También trabajé la marca Kingsbury, de pan de molde: su packaging, un calendario ilustrado y animaciones para redes.",
           "role": "Líder de Diseño",
           "years": "2021–2024",
-          "scope": "Packaging, envases, punto de venta y contenido para redes",
+          "scope": "Packaging, envases, punto de venta, calendario Kingsbury y contenido para redes",
           "mediaBg": "#F6F0E6",
           "cover": {
             "src": "assets/proyectos/castano/1.1a-vaso-arte-plano.webp",
@@ -175,6 +175,106 @@
               ]
             },
             {
+              "title": "Kingsbury · Calendario 2022",
+              "text": "Calendario de 18 páginas para Kingsbury, la marca de pan de molde de Castaño. Ilustración de ciudad en tonos azules con toda la línea de panes al frente.",
+              "layout": "feature",
+              "media": [
+                {
+                  "src": "assets/proyectos/kingsbury-calendario-2022/2.1-portada.webp",
+                  "fallback": "assets/proyectos/kingsbury-calendario-2022/2.1-portada.jpg",
+                  "alt": "Portada del calendario Kingsbury 2022: ilustración de una ciudad en tonos azules con la línea completa de panes de molde al frente",
+                  "ratio": "800/511",
+                  "caption": "Portada ilustrada con la línea completa de productos"
+                }
+              ]
+            },
+            {
+              "title": "Kingsbury · Mes a mes",
+              "text": "Cada mes toma el color de un producto y suma una receta de sándwich con un QR para verla completa.",
+              "layout": "grid",
+              "columns": 3,
+              "media": [
+                {
+                  "src": "assets/proyectos/kingsbury-calendario-2022/2.2-enero-hi-low.webp",
+                  "fallback": "assets/proyectos/kingsbury-calendario-2022/2.2-enero-hi-low.jpg",
+                  "alt": "Página de enero del calendario Kingsbury en verde, con el lanzamiento del pan Hi Low",
+                  "ratio": "800/511",
+                  "caption": "Enero: lanzamiento del nuevo pan Hi Low"
+                },
+                {
+                  "src": "assets/proyectos/kingsbury-calendario-2022/2.3-junio-pan-perfecto.webp",
+                  "fallback": "assets/proyectos/kingsbury-calendario-2022/2.3-junio-pan-perfecto.jpg",
+                  "alt": "Página de junio del calendario Kingsbury en azul, con el Pan Perfecto y una receta de sándwich",
+                  "ratio": "800/511",
+                  "caption": "Junio: Pan Perfecto, con receta y QR"
+                },
+                {
+                  "src": "assets/proyectos/kingsbury-calendario-2022/2.4-diciembre-wholegrain.webp",
+                  "fallback": "assets/proyectos/kingsbury-calendario-2022/2.4-diciembre-wholegrain.jpg",
+                  "alt": "Página de diciembre del calendario Kingsbury en café, con el pan Integral Wholegrain y una receta de sándwich",
+                  "ratio": "800/509",
+                  "caption": "Diciembre: Integral Wholegrain, con receta y QR"
+                }
+              ]
+            },
+            {
+              "title": "Kingsbury · Contraportada",
+              "text": "Cierra con el pan Hi Low en verde, el lanzamiento que abre el año.",
+              "layout": "feature",
+              "media": [
+                {
+                  "src": "assets/proyectos/kingsbury-calendario-2022/2.5-contraportada-hi-low.webp",
+                  "fallback": "assets/proyectos/kingsbury-calendario-2022/2.5-contraportada-hi-low.jpg",
+                  "alt": "Contraportada del calendario Kingsbury en verde con el pan Hi Low",
+                  "ratio": "80/51"
+                }
+              ]
+            },
+            {
+              "title": "Kingsbury · Animaciones para redes",
+              "text": "Piezas cortas para redes: Pan Perfecto, el integral Wholegrain y la versión 50/50, mitad integral y mitad blanco.",
+              "layout": "grid",
+              "columns": 4,
+              "media": [
+                {
+                  "src": "assets/proyectos/kingsbury-calendario-2022/video-716186262.webp",
+                  "fallback": "assets/proyectos/kingsbury-calendario-2022/video-716186262.jpg",
+                  "alt": "Animación de Pan Perfecto de Kingsbury",
+                  "ratio": "1/1",
+                  "caption": "Pan Perfecto",
+                  "kind": "video",
+                  "vimeo": "https://vimeo.com/716186262"
+                },
+                {
+                  "src": "assets/proyectos/kingsbury-calendario-2022/video-716186176.webp",
+                  "fallback": "assets/proyectos/kingsbury-calendario-2022/video-716186176.jpg",
+                  "alt": "Animación de Kingsbury con un sándwich de pan integral",
+                  "ratio": "1/1",
+                  "caption": "Kingsbury",
+                  "kind": "video",
+                  "vimeo": "https://vimeo.com/716186176"
+                },
+                {
+                  "src": "assets/proyectos/kingsbury-calendario-2022/video-716184993.webp",
+                  "fallback": "assets/proyectos/kingsbury-calendario-2022/video-716184993.jpg",
+                  "alt": "Animación del Pan Integral Wholegrain de Kingsbury",
+                  "ratio": "1/1",
+                  "caption": "Wholegrain",
+                  "kind": "video",
+                  "vimeo": "https://vimeo.com/716184993"
+                },
+                {
+                  "src": "assets/proyectos/kingsbury-calendario-2022/video-716186218.webp",
+                  "fallback": "assets/proyectos/kingsbury-calendario-2022/video-716186218.jpg",
+                  "alt": "Animación 50/50 de Kingsbury: mitad pan integral y mitad pan blanco",
+                  "ratio": "1/1",
+                  "caption": "50/50",
+                  "kind": "video",
+                  "vimeo": "https://vimeo.com/716186218"
+                }
+              ]
+            },
+            {
               "title": "De la pantalla a la imprenta",
               "layout": "grid",
               "columns": 3,
@@ -294,137 +394,6 @@
           "position": [
             24,
             30
-          ]
-        },
-        {
-          "id": "kingsbury-calendario-2022",
-          "title": "Kingsbury · Calendario 2022",
-          "isDemo": false,
-          "type": "Diseño editorial e ilustración",
-          "client": "Kingsbury (marca de Castaño)",
-          "subtitle": "Un calendario que presenta la línea de panes de molde mes a mes.",
-          "intro": "Calendario de 18 páginas para Kingsbury, marca de pan de molde de Castaño. Cada mes toma el color de uno de los productos y lo acompaña con una receta de sándwich y un código QR para verla completa. Abre con una ilustración de ciudad en tonos azules con toda la línea al frente, y usa el mes de enero para lanzar el nuevo pan Hi Low.",
-          "role": "Diseño editorial e ilustración",
-          "years": "2021–2022",
-          "scope": "Calendario de 18 páginas e ilustración de portada",
-          "mediaBg": "#DCE8F4",
-          "cover": {
-            "src": "assets/proyectos/kingsbury-calendario-2022/2.0-montaje-calendario-escritorio.webp",
-            "fallback": "assets/proyectos/kingsbury-calendario-2022/2.0-montaje-calendario-escritorio.jpg",
-            "alt": "Montaje del calendario triangular de escritorio Kingsbury 2022, anillado arriba, con la portada ilustrada al frente sobre un escritorio",
-            "ratio": "3/2"
-          },
-          "sections": [
-            {
-              "title": "Portada",
-              "text": "Ilustración de ciudad en tonos azules con toda la línea de panes al frente.",
-              "layout": "feature",
-              "media": [
-                {
-                  "src": "assets/proyectos/kingsbury-calendario-2022/2.1-portada.webp",
-                  "fallback": "assets/proyectos/kingsbury-calendario-2022/2.1-portada.jpg",
-                  "alt": "Portada del calendario Kingsbury 2022: ilustración de una ciudad en tonos azules con la línea completa de panes de molde al frente",
-                  "ratio": "800/511",
-                  "caption": "Portada ilustrada con la línea completa de productos"
-                }
-              ]
-            },
-            {
-              "title": "Mes a mes",
-              "text": "Cada mes toma el color de un producto y suma una receta de sándwich con un QR para verla completa.",
-              "layout": "grid",
-              "columns": 3,
-              "media": [
-                {
-                  "src": "assets/proyectos/kingsbury-calendario-2022/2.2-enero-hi-low.webp",
-                  "fallback": "assets/proyectos/kingsbury-calendario-2022/2.2-enero-hi-low.jpg",
-                  "alt": "Página de enero del calendario Kingsbury en verde, con el lanzamiento del pan Hi Low",
-                  "ratio": "800/511",
-                  "caption": "Enero: lanzamiento del nuevo pan Hi Low"
-                },
-                {
-                  "src": "assets/proyectos/kingsbury-calendario-2022/2.3-junio-pan-perfecto.webp",
-                  "fallback": "assets/proyectos/kingsbury-calendario-2022/2.3-junio-pan-perfecto.jpg",
-                  "alt": "Página de junio del calendario Kingsbury en azul, con el Pan Perfecto y una receta de sándwich",
-                  "ratio": "800/511",
-                  "caption": "Junio: Pan Perfecto, con receta y QR"
-                },
-                {
-                  "src": "assets/proyectos/kingsbury-calendario-2022/2.4-diciembre-wholegrain.webp",
-                  "fallback": "assets/proyectos/kingsbury-calendario-2022/2.4-diciembre-wholegrain.jpg",
-                  "alt": "Página de diciembre del calendario Kingsbury en café, con el pan Integral Wholegrain y una receta de sándwich",
-                  "ratio": "800/509",
-                  "caption": "Diciembre: Integral Wholegrain, con receta y QR"
-                }
-              ]
-            },
-            {
-              "title": "Contraportada",
-              "text": "Cierra con el pan Hi Low en verde, el lanzamiento que abre el año.",
-              "layout": "feature",
-              "media": [
-                {
-                  "src": "assets/proyectos/kingsbury-calendario-2022/2.5-contraportada-hi-low.webp",
-                  "fallback": "assets/proyectos/kingsbury-calendario-2022/2.5-contraportada-hi-low.jpg",
-                  "alt": "Contraportada del calendario Kingsbury en verde con el pan Hi Low",
-                  "ratio": "80/51"
-                }
-              ]
-            },
-            {
-              "title": "Animaciones para redes",
-              "text": "Piezas cortas para redes: Pan Perfecto, el integral Wholegrain y la versión 50/50, mitad integral y mitad blanco.",
-              "layout": "grid",
-              "columns": 4,
-              "media": [
-                {
-                  "src": "assets/proyectos/kingsbury-calendario-2022/video-716186262.webp",
-                  "fallback": "assets/proyectos/kingsbury-calendario-2022/video-716186262.jpg",
-                  "alt": "Animación de Pan Perfecto de Kingsbury",
-                  "ratio": "1/1",
-                  "caption": "Pan Perfecto",
-                  "kind": "video",
-                  "vimeo": "https://vimeo.com/716186262"
-                },
-                {
-                  "src": "assets/proyectos/kingsbury-calendario-2022/video-716186176.webp",
-                  "fallback": "assets/proyectos/kingsbury-calendario-2022/video-716186176.jpg",
-                  "alt": "Animación de Kingsbury con un sándwich de pan integral",
-                  "ratio": "1/1",
-                  "caption": "Kingsbury",
-                  "kind": "video",
-                  "vimeo": "https://vimeo.com/716186176"
-                },
-                {
-                  "src": "assets/proyectos/kingsbury-calendario-2022/video-716184993.webp",
-                  "fallback": "assets/proyectos/kingsbury-calendario-2022/video-716184993.jpg",
-                  "alt": "Animación del Pan Integral Wholegrain de Kingsbury",
-                  "ratio": "1/1",
-                  "caption": "Wholegrain",
-                  "kind": "video",
-                  "vimeo": "https://vimeo.com/716184993"
-                },
-                {
-                  "src": "assets/proyectos/kingsbury-calendario-2022/video-716186218.webp",
-                  "fallback": "assets/proyectos/kingsbury-calendario-2022/video-716186218.jpg",
-                  "alt": "Animación 50/50 de Kingsbury: mitad pan integral y mitad pan blanco",
-                  "ratio": "1/1",
-                  "caption": "50/50",
-                  "kind": "video",
-                  "vimeo": "https://vimeo.com/716186218"
-                }
-              ]
-            }
-          ],
-          "goal": "",
-          "contribution": "",
-          "tools": [],
-          "result": "",
-          "image": "assets/proyectos/kingsbury-calendario-2022/2.0-montaje-calendario-escritorio.webp",
-          "gallery": [],
-          "position": [
-            77,
-            28
           ]
         },
         {
@@ -742,6 +711,135 @@
           "position": [
             32,
             74
+          ]
+        },
+        {
+          "id": "proust-house",
+          "title": "Proust House",
+          "isDemo": false,
+          "type": "Contenido para redes con IA",
+          "client": "Proust House (agencia)",
+          "subtitle": "Sistemas visuales de Instagram hechos con IA para tres clientes de la agencia: una escuela Montessori, un centro de terapia y un espacio de juego.",
+          "intro": "Proust House es una agencia con clientes en Estados Unidos. Para tres de ellos armé con IA (Claude Design) un sistema visual de Instagram: colores, tipografías, plantillas de posts, carruseles, historias y un tríptico fijo para el perfil, para que cada pieza nueva salga con el mismo lenguaje. Las capturas no incluyen las fotos reales de los clientes.",
+          "role": "Diseñadora Gráfica y Digital",
+          "context": "Agencia · tres clientes",
+          "years": "2026",
+          "scope": "Kit de marca, posts, carruseles, historias y tríptico de perfil para Instagram",
+          "mediaBg": "#EFEAE2",
+          "links": [],
+          "cover": {
+            "src": "assets/proyectos/proust-house/9.0-portada.webp",
+            "fallback": "assets/proyectos/proust-house/9.0-portada.jpg",
+            "alt": "Piezas de Instagram de los tres clientes de Proust House: Scotch Plains Montessori, Arbor Counseling Centers e Imagination Station",
+            "ratio": "8/5"
+          },
+          "sections": [
+            {
+              "title": "Scotch Plains Montessori",
+              "layout": "grid",
+              "columns": 3,
+              "text": "Escuela Montessori en New Jersey. Tres preguntas ordenan todo (¿qué es?, ¿para quién?, ¿por qué SPM?) y cada carrusel tiene su color de acento sobre crema y azul petróleo, con Playfair Display y Figtree.",
+              "media": [
+                {
+                  "src": "assets/proyectos/proust-house/9.1a-spm-posts.webp",
+                  "fallback": "assets/proyectos/proust-house/9.1a-spm-posts.jpg",
+                  "alt": "Dos posts de SPM: «Math your child can hold» con las cuentas doradas, y «That’s what Kinder Prep is for»",
+                  "ratio": "175/164",
+                  "caption": "Posts"
+                },
+                {
+                  "src": "assets/proyectos/proust-house/9.1b-spm-preguntas.webp",
+                  "fallback": "assets/proyectos/proust-house/9.1b-spm-preguntas.jpg",
+                  "alt": "Mapa de las tres preguntas de SPM, qué es, para quién es y por qué SPM, con un color por carrusel",
+                  "ratio": "1100/1411",
+                  "caption": "Tres preguntas"
+                },
+                {
+                  "src": "assets/proyectos/proust-house/9.1c-spm-kit.webp",
+                  "fallback": "assets/proyectos/proust-house/9.1c-spm-kit.jpg",
+                  "alt": "Kit de SPM con colores base, un color de acento por carrusel, tipografías Playfair Display y Figtree y piezas",
+                  "ratio": "1000/2239",
+                  "caption": "Kit de marca"
+                }
+              ]
+            },
+            {
+              "title": "Arbor Counseling Centers",
+              "layout": "grid",
+              "columns": 2,
+              "text": "Centro de terapia en New Jersey. Base crema y espresso, Fraunces y Figtree, puntos terracota y paneles de vidrio sobre foto. Incluye tríptico fijo del perfil, posts e historias. Nombres del equipo ocultos.",
+              "media": [
+                {
+                  "src": "assets/proyectos/proust-house/9.2a-arbor-triptico.webp",
+                  "fallback": "assets/proyectos/proust-house/9.2a-arbor-triptico.jpg",
+                  "alt": "Tríptico fijo de Arbor sobre fondo oscuro con el mensaje «Room to breathe» y un botón de consulta gratis",
+                  "ratio": "1400/907",
+                  "caption": "Tríptico del perfil"
+                },
+                {
+                  "src": "assets/proyectos/proust-house/9.2b-arbor-posts.webp",
+                  "fallback": "assets/proyectos/proust-house/9.2b-arbor-posts.jpg",
+                  "alt": "Posts individuales de Arbor sobre fondos de foto difuminada, con preguntas, cifras y un calendario",
+                  "ratio": "48/67",
+                  "caption": "Posts"
+                },
+                {
+                  "src": "assets/proyectos/proust-house/9.2c-arbor-historias.webp",
+                  "fallback": "assets/proyectos/proust-house/9.2c-arbor-historias.jpg",
+                  "alt": "Seis historias de Arbor con paneles de vidrio: consulta, seguros, ubicación y equipo",
+                  "ratio": "1900/709",
+                  "caption": "Historias"
+                }
+              ]
+            },
+            {
+              "title": "Imagination Station",
+              "layout": "grid",
+              "columns": 2,
+              "text": "Espacio de juego y fiestas en Texas. Fondos crema y rosa empolvado, títulos en Bebas Neue, manchas orgánicas como los murales del salón y anillos de texto en los highlights.",
+              "media": [
+                {
+                  "src": "assets/proyectos/proust-house/9.3a-imagination-kit.webp",
+                  "fallback": "assets/proyectos/proust-house/9.3a-imagination-kit.jpg",
+                  "alt": "Kit de Imagination Station con paleta, títulos condensados, anillos de texto y botones",
+                  "ratio": "200/287",
+                  "caption": "Kit de marca"
+                },
+                {
+                  "src": "assets/proyectos/proust-house/9.3b-imagination-posts.webp",
+                  "fallback": "assets/proyectos/proust-house/9.3b-imagination-posts.jpg",
+                  "alt": "Dos posts de Imagination Station: «One room. Many stories» y «Pick your stop» como mapa de metro",
+                  "ratio": "1400/1209",
+                  "caption": "Posts"
+                },
+                {
+                  "src": "assets/proyectos/proust-house/9.3c-imagination-carrusel.webp",
+                  "fallback": "assets/proyectos/proust-house/9.3c-imagination-carrusel.jpg",
+                  "alt": "Carrusel Open Play de Imagination Station en seis láminas, con manchas orgánicas y precios",
+                  "ratio": "950/339",
+                  "caption": "Carrusel Open Play"
+                },
+                {
+                  "src": "assets/proyectos/proust-house/9.3d-imagination-perfil.webp",
+                  "fallback": "assets/proyectos/proust-house/9.3d-imagination-perfil.jpg",
+                  "alt": "Perfil de Instagram de Imagination Station con highlights y la grilla de posts",
+                  "ratio": "3/10",
+                  "caption": "Perfil y grilla"
+                }
+              ]
+            }
+          ],
+          "goal": "",
+          "contribution": "",
+          "tools": [
+            "Claude Design (IA)"
+          ],
+          "result": "",
+          "image": "assets/proyectos/proust-house/9.0-portada.webp",
+          "gallery": [],
+          "position": [
+            77,
+            28
           ]
         }
       ]

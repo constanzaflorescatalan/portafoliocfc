@@ -107,3 +107,13 @@ Caso de estudio UX/UI armado con el material del Drive de Coni (carpeta ROBERT �
 - **Kingsbury 2022:** se completaron los textos que faltaban (portada, mes a mes, contraportada y animaciones), cortos y directos.
 - **Herramientas:** el caso ahora muestra «Herramientas» solo cuando hay datos. Cargadas las que se pueden comprobar: Castaño (Illustrator, Pantone, render 3D), Grado Cerrado (Ionic, Angular, .NET Core, Azure, PostgreSQL, Firebase), R·MEDY (Figma), Agenda de Vida (HTML, CSS, JavaScript, SVG) y DUIBHRÉ (React, Vite, CSS). Faltan Kingsbury, Hijas del Caldero y Vancouver Laser: pendiente de Coni.
 - **Head y Calu con IA:** pendiente. En el Drive no apareció material de IA de esas marcas (solo carpetas «IA …» de decoración de espacios y una propuesta de servicios con precios, que no se usa).
+
+## Cambio del 14 de diciembre (2): Proust House con SPM, Arbor e Imagination Station; Kingsbury dentro de Castaño
+
+- **Proust House** es ahora un proyecto de Diseño (agencia) y muestra adentro a sus tres clientes: **Scotch Plains Montessori (SPM)**, **Arbor Counseling Centers** e **Imagination Station**. Son sistemas de Instagram hechos con IA (Claude Design). Se mantiene la regla: Proust House es la agencia y los tres son sus clientes, no marcas propias.
+- Origen: zip de Coni con el código de los tres lienzos (`*.dc.html`). **Las fotos subidas no vienen en el zip** (rutas `/_blob/…`), así que cada tablero se renderizó sin fotos y se ocultaron los íconos de imagen rota.
+- **Piezas elegidas:** SPM (posts, mapa de tres preguntas, kit), Arbor (tríptico del perfil, posts, historias) e Imagination Station (kit, posts, carrusel Open Play, perfil y grilla).
+- **Piezas dejadas fuera a propósito:** tableros con nombres de personal de los clientes (equipo de Arbor, directora y dueñas de SPM, equipo de Imagination), tableros casi vacíos sin sus fotos y el «Sistema visual» de Arbor, que dice estar basado en la web de otra marca (Attune).
+- **Nombres ocultos:** en los tableros de Arbor elegidos aparecían nombres de terapeutas; se reemplazaron por «Nombre» al renderizar (el diseño original no se modificó).
+- **Kingsbury** deja de ser un proyecto aparte: su calendario 2022 (portada, mes a mes, contraportada) y sus animaciones pasaron a Castaño, junto a «Packaging Kingsbury». Las imágenes siguen en `public/assets/proyectos/kingsbury-calendario-2022/`.
+- Pendiente de Coni: confirmar año («2026») y contexto («Agencia · tres clientes»), y si en las fotos reales de cada cliente hay permiso para mostrarlas.
