@@ -129,9 +129,9 @@ Caso de estudio UX/UI armado con el material del Drive de Coni (carpeta ROBERT �
 - **Imagination Station** se volvió a renderizar con sus fotos (0 imágenes rotas) y se agregó el carrusel de cumpleaños. Las fotos parecen generadas con IA (estilo uniforme, sin personas reales), pero **falta que Coni lo confirme**; por eso el texto de la página no lo afirma.
 - **SPM: fotos NO incluidas en el sitio.** Muestran caras de niños y niñas identificables (parecen de banco de imágenes, sin confirmar). Como el repositorio es público, no se subieron. Los tableros de SPM siguen sin foto. Pendiente de Coni: si tiene permiso del cliente para mostrarlas, o si se usan versiones con las caras ocultas.
 
-## Cambio del 14 de diciembre (5): más piezas de SPM, fotos con caras desenfocadas
+## Cambio del 14 de diciembre (5): más piezas de SPM
 
 - Coni pidió mostrar más cosas de SPM. Se sumaron tres carruseles de seis láminas (método, comidas incluidas y visita en persona), dos posts más (comidas y visita) y una propuesta de historias, además del kit con sus fotos.
-- **Fotos con caras de niños: desenfocadas** (9 de 14, desenfoque fuerte antes de renderizar). Se conservan solo las que no muestran caras: el edificio de la escuela, la vianda, la mesa con vasos de colores y niños de espaldas. El texto del proyecto lo dice. Los originales no se tocan ni se suben al repositorio.
+- **Fotos con niños sin desenfocar:** primero se publicaron con las caras desenfocadas; después Coni escribió «ponlas si tenemos el permiso» (se entendió como que el permiso existe). **Falta confirmarlo con claridad**: el repositorio es público, así que si el cliente no autoriza, hay que volver a la versión desenfocada (el script de render la genera) y rehacer el historial de las imágenes.
 - **No se usaron** los tableros «con foto» (`D*-fotos`) ni los que tienen textos pendientes entre corchetes (por ejemplo «[dirección]», «[hora]»).
-- Pendiente de Coni: si tiene permiso del cliente para mostrar las fotos sin desenfocar.
+- **Arbor sigue sin fotos:** el zip pedido al otro Claude no las trae. Hay 48 para los tableros Kit; están pendientes.

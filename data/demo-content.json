@@ -750,7 +750,7 @@
                 {
                   "src": "assets/proyectos/proust-house/9.1d-spm-posts-comidas.webp",
                   "fallback": "assets/proyectos/proust-house/9.1d-spm-posts-comidas.jpg",
-                  "alt": "Dos posts de SPM sobre las comidas incluidas: lista de tareas tachadas y una encuesta con foto desenfocada",
+                  "alt": "Dos posts de SPM sobre las comidas incluidas: lista de tareas tachadas y una encuesta con la foto de la mesa",
                   "ratio": "500/469",
                   "caption": "Posts · comidas"
                 },
@@ -764,7 +764,7 @@
                 {
                   "src": "assets/proyectos/proust-house/9.1f-spm-historias.webp",
                   "fallback": "assets/proyectos/proust-house/9.1f-spm-historias.jpg",
-                  "alt": "Tres propuestas de historias de SPM: anuncio, encuesta y foto con enlace",
+                  "alt": "Tres propuestas de historias de SPM: anuncio, encuesta y foto con enlace al tour",
                   "ratio": "1000/871",
                   "caption": "Historias"
                 },
@@ -787,7 +787,7 @@
             {
               "title": "SPM · Carruseles",
               "layout": "feature",
-              "text": "Carruseles de seis láminas. La portada es una pregunta de las familias y todos cierran con una invitación a la visita. Fotos con caras de niños desenfocadas.",
+              "text": "Carruseles de seis láminas. La portada es una pregunta de las familias y todos cierran con una invitación a la visita.",
               "media": [
                 {
                   "src": "assets/proyectos/proust-house/9.1g-spm-carrusel-metodo.webp",
